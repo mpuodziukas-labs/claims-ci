@@ -1,0 +1,6 @@
+__pycache__/
+probe.txt
+*.pyc
+*.bak*
+.pytest_cache/
+.DS_Store

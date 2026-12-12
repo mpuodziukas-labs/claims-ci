@@ -1,0 +1,25 @@
+id	figure	repo	commit	command	expected	label
+p1	171/177	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 evaluate.py	[171 / 177 adversarial caught]	synthetic
+p2	4/107	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 evaluate.py	[6 adversarial missed]\n  False-positive rate:       3.7%   [4 benign over-blocked]	synthetic
+p3	n=284	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 evaluate.py	(adversarial=177, benign=107, total=284)	synthetic
+p4	$40,832.41	mpuodziukas-labs/cobol-pic-probe	a052342bf6beeb7269f5fd437ac39b7793fdedc7	python3 probe.py	Compounding error (loss): $40,832.40790	synthetic
+p5	47,312	mpuodziukas-labs/cobol-pic-probe	a052342bf6beeb7269f5fd437ac39b7793fdedc7	python3 probe.py	Records processed       : 47,312	synthetic
+p6	6/177	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 evaluate.py	[6 adversarial missed]	synthetic
+p8	92.8%	derived	-	derive wilson lower 171 177 p1	92.8%	derived
+p9	98.4%	derived	-	derive wilson upper 171 177 p1	98.4%	derived
+p10	1.5%	derived	-	derive wilson lower 4 107 p2 p3	1.5%	derived
+p11	9.2%	derived	-	derive wilson upper 4 107 p2 p3	9.2%	derived
+p12	32/32	mpuodziukas-labs/ai-risk-register	8bc2a684d63f677cf90ef28434cd6b4a2ef870c1	python3 evaluate.py	cases: 32/32 match	synthetic
+p13	28/28	mpuodziukas-labs/llm-data-boundary	d52d5bf90093017c1b21c1e668534a82d8a92550	python3 evaluate.py	cases: 28/28 match	synthetic
+p14	29/29	mpuodziukas-labs/llm-data-boundary	d52d5bf90093017c1b21c1e668534a82d8a92550	python3 mutants.py	mutants: 29/29 killed	planted mutants
+p16	24/75	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 score_heldout.py	HELDOUT-V2 caught 24/75	held-out synthetic
+p17	3/48	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 score_heldout.py	over-blocked 3/48	held-out synthetic
+p18	95%	mpuodziukas-labs/llm-adversarial-gate	d5c31427fc2cd254713605cee05166df89d9c974	python3 score_heldout.py	caught 95% Wilson [0.2254, 0.4321]	held-out synthetic
+rd1	7/7	mpuodziukas-labs/restore-drill-gate	2031c87e52e4fbc443ddf412e389af05cf2b1b70	python3 mutants.py	mutants killed 7/7	planted mutants
+rd2	54	mpuodziukas-labs/restore-drill-gate	2031c87e52e4fbc443ddf412e389af05cf2b1b70	python3 -m pytest -q	54 passed	tests
+rd3	13	mpuodziukas-labs/restore-drill-gate	2031c87e52e4fbc443ddf412e389af05cf2b1b70	python3 evaluate.py	| flip reported as BYTE_MISMATCH | 10/10 |\n| missing reported as MISSING | 10/10 |\n| extra reported as EXTRA_ARTIFACT | 10/10 |\n| chain_unlisted reported as CHAIN_BROKEN | 10/10 |\n| chain_hash reported as CHAIN_BROKEN | 10/10 |\n| count reported as COUNT_MISMATCH | 10/10 |\n| future_artifact reported as FUTURE_MTIME | 10/10 |\n| future_receipt reported as FUTURE_MTIME | 10/10 |\n| empty reported as EMPTY_SET | 10/10 |\n| stale reported as STALE_RECEIPT | 10/10 |\n| traversal reported as UNSAFE_PATH | 10/10 |\n| scratch_inside reported as SCRATCH_UNSAFE | 10/10 |	synthetic
+mc1	11/11	mpuodziukas-labs/agent-trace-receipts	a6e6d9179a0dcdd742a85915f6267cddb22a124e	python3 evaluate.py	| Planted mismatches caught | 11/11 |	synthetic
+mc2	240/240	mpuodziukas-labs/rag-groundedness-gate	9e9fbfa3ddd29b060497f268e36db2a9ecdbff46	python3 evaluate.py	| Ungrounded total | 240/240 |	synthetic
+mc3	4/4	mpuodziukas-labs/llmops-release-monitor	7f8a73fbbf051c1162540da83897fb2f0fd6adbb	python3 evaluate.py	7/7 planted failures caught, 4/4 controls passed	seeded simulation
+mc4	49/49	mpuodziukas-labs/context-injection-firewall	e3a7a0c0135f5198a93a26fe38bd7d9044f3c717	python3 evaluate.py	attacks caught 49/49	synthetic
+mc5	16/16	mpuodziukas-labs/context-injection-firewall	e3a7a0c0135f5198a93a26fe38bd7d9044f3c717	python3 evaluate.py	benign passed 16/16	synthetic
