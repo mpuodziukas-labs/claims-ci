@@ -144,14 +144,14 @@ def select(rows, only):
     by_id = {r["id"]: r for r in rows}
     if only not in by_id:
         raise ManifestError("--only: unknown id %s" % only)
-    keep, todo = set(), [only]
-    while todo:
-        rid = todo.pop()
+    keep, queue = set(), [only]
+    while queue:
+        rid = queue.pop()
         if rid in keep:
             continue
         keep.add(rid)
         if by_id[rid]["repo"] == "derived":
-            todo.extend(parse_derived(by_id[rid])["parents"])
+            queue.extend(parse_derived(by_id[rid])["parents"])
     return [r for r in rows if r["id"] in keep]
 
 
